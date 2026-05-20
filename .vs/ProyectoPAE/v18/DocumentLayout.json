@@ -1,0 +1,181 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Jean Pinz\u00F3n\\source\\repos\\ProyectoPAE\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7273FB48-47FC-9FC3-6783-A4974C54EE0C}|ProyectoPAE.csproj|c:\\users\\jean pinz\u00F3n\\source\\repos\\proyectopae\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7273FB48-47FC-9FC3-6783-A4974C54EE0C}|ProyectoPAE.csproj|solutionrelative:controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7273FB48-47FC-9FC3-6783-A4974C54EE0C}|ProyectoPAE.csproj|c:\\users\\jean pinz\u00F3n\\source\\repos\\proyectopae\\models\\calificacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7273FB48-47FC-9FC3-6783-A4974C54EE0C}|ProyectoPAE.csproj|solutionrelative:models\\calificacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7273FB48-47FC-9FC3-6783-A4974C54EE0C}|ProyectoPAE.csproj|c:\\users\\jean pinz\u00F3n\\source\\repos\\proyectopae\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7273FB48-47FC-9FC3-6783-A4974C54EE0C}|ProyectoPAE.csproj|solutionrelative:models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7273FB48-47FC-9FC3-6783-A4974C54EE0C}|ProyectoPAE.csproj|c:\\users\\jean pinz\u00F3n\\source\\repos\\proyectopae\\models\\reporteestudianteviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7273FB48-47FC-9FC3-6783-A4974C54EE0C}|ProyectoPAE.csproj|solutionrelative:models\\reporteestudianteviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7273FB48-47FC-9FC3-6783-A4974C54EE0C}|ProyectoPAE.csproj|c:\\users\\jean pinz\u00F3n\\source\\repos\\proyectopae\\views\\admin\\vistareportepdf.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7273FB48-47FC-9FC3-6783-A4974C54EE0C}|ProyectoPAE.csproj|solutionrelative:views\\admin\\vistareportepdf.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7273FB48-47FC-9FC3-6783-A4974C54EE0C}|ProyectoPAE.csproj|c:\\users\\jean pinz\u00F3n\\source\\repos\\proyectopae\\models\\materia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7273FB48-47FC-9FC3-6783-A4974C54EE0C}|ProyectoPAE.csproj|solutionrelative:models\\materia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7273FB48-47FC-9FC3-6783-A4974C54EE0C}|ProyectoPAE.csproj|c:\\users\\jean pinz\u00F3n\\source\\repos\\proyectopae\\views\\admin\\listaestudiantes.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7273FB48-47FC-9FC3-6783-A4974C54EE0C}|ProyectoPAE.csproj|solutionrelative:views\\admin\\listaestudiantes.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7273FB48-47FC-9FC3-6783-A4974C54EE0C}|ProyectoPAE.csproj|c:\\users\\jean pinz\u00F3n\\source\\repos\\proyectopae\\views\\home\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7273FB48-47FC-9FC3-6783-A4974C54EE0C}|ProyectoPAE.csproj|solutionrelative:views\\home\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7273FB48-47FC-9FC3-6783-A4974C54EE0C}|ProyectoPAE.csproj|c:\\users\\jean pinz\u00F3n\\source\\repos\\proyectopae\\models\\estudiante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7273FB48-47FC-9FC3-6783-A4974C54EE0C}|ProyectoPAE.csproj|solutionrelative:models\\estudiante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7273FB48-47FC-9FC3-6783-A4974C54EE0C}|ProyectoPAE.csproj|c:\\users\\jean pinz\u00F3n\\source\\repos\\proyectopae\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7273FB48-47FC-9FC3-6783-A4974C54EE0C}|ProyectoPAE.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ReporteEstudianteViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Jean Pinz\u00F3n\\source\\repos\\ProyectoPAE\\Models\\ReporteEstudianteViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ReporteEstudianteViewModel.cs",
+              "ToolTip": "C:\\Users\\Jean Pinz\u00F3n\\source\\repos\\ProyectoPAE\\Models\\ReporteEstudianteViewModel.cs",
+              "RelativeToolTip": "Models\\ReporteEstudianteViewModel.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T20:09:48.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ListaEstudiantes.cshtml",
+              "DocumentMoniker": "C:\\Users\\Jean Pinz\u00F3n\\source\\repos\\ProyectoPAE\\Views\\Admin\\ListaEstudiantes.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\ListaEstudiantes.cshtml",
+              "ToolTip": "C:\\Users\\Jean Pinz\u00F3n\\source\\repos\\ProyectoPAE\\Views\\Admin\\ListaEstudiantes.cshtml",
+              "RelativeToolTip": "Views\\Admin\\ListaEstudiantes.cshtml",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAQwBwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-18T14:57:17.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "VistaReportePDF.cshtml",
+              "DocumentMoniker": "C:\\Users\\Jean Pinz\u00F3n\\source\\repos\\ProyectoPAE\\Views\\Admin\\VistaReportePDF.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\VistaReportePDF.cshtml",
+              "ToolTip": "C:\\Users\\Jean Pinz\u00F3n\\source\\repos\\ProyectoPAE\\Views\\Admin\\VistaReportePDF.cshtml",
+              "RelativeToolTip": "Views\\Admin\\VistaReportePDF.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAACJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-18T14:16:25.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\Jean Pinz\u00F3n\\source\\repos\\ProyectoPAE\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\Jean Pinz\u00F3n\\source\\repos\\ProyectoPAE\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T14:12:50.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Jean Pinz\u00F3n\\source\\repos\\ProyectoPAE\\Models\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Models\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Jean Pinz\u00F3n\\source\\repos\\ProyectoPAE\\Models\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Models\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T15:01:30.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Calificacion.cs",
+              "DocumentMoniker": "C:\\Users\\Jean Pinz\u00F3n\\source\\repos\\ProyectoPAE\\Models\\Calificacion.cs",
+              "RelativeDocumentMoniker": "Models\\Calificacion.cs",
+              "ToolTip": "C:\\Users\\Jean Pinz\u00F3n\\source\\repos\\ProyectoPAE\\Models\\Calificacion.cs",
+              "RelativeToolTip": "Models\\Calificacion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T20:14:49.168Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Materia.cs",
+              "DocumentMoniker": "C:\\Users\\Jean Pinz\u00F3n\\source\\repos\\ProyectoPAE\\Models\\Materia.cs",
+              "RelativeDocumentMoniker": "Models\\Materia.cs",
+              "ToolTip": "C:\\Users\\Jean Pinz\u00F3n\\source\\repos\\ProyectoPAE\\Models\\Materia.cs",
+              "RelativeToolTip": "Models\\Materia.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T20:28:46.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\Jean Pinz\u00F3n\\source\\repos\\ProyectoPAE\\Views\\Home\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\Jean Pinz\u00F3n\\source\\repos\\ProyectoPAE\\Views\\Home\\Dashboard.cshtml",
+              "RelativeToolTip": "Views\\Home\\Dashboard.cshtml",
+              "ViewState": "AgIAAC0BAAAAAAAAAAAAAKABAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-18T14:19:36.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Estudiante.cs",
+              "DocumentMoniker": "C:\\Users\\Jean Pinz\u00F3n\\source\\repos\\ProyectoPAE\\Models\\Estudiante.cs",
+              "RelativeDocumentMoniker": "Models\\Estudiante.cs",
+              "ToolTip": "C:\\Users\\Jean Pinz\u00F3n\\source\\repos\\ProyectoPAE\\Models\\Estudiante.cs",
+              "RelativeToolTip": "Models\\Estudiante.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T15:12:49.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Jean Pinz\u00F3n\\source\\repos\\ProyectoPAE\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Jean Pinz\u00F3n\\source\\repos\\ProyectoPAE\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T13:58:55.536Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
